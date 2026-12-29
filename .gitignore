@@ -1,0 +1,36 @@
+# Ambientes Python / caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Builds e binarios (publicar apenas via GitHub Releases)
+build/
+dist/
+*.spec
+*.exe
+
+# Sessoes, tokens e configuracoes pessoais (NUNCA publicar)
+.env
+.env.*
+browser.json
+oauth.json
+spotify_config.json
+spotify_token.json
+spotify_web_session.json
+.spotify_cache
+.cache*
+
+# Backups e exportacoes pessoais
+backup_ytm_*.json
+backup_ytm_*.csv
+backup_spotify_*.json
+backup_spotify_*.csv
+
+# Ficheiros do sistema operativo / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
