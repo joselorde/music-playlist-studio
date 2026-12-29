@@ -21,6 +21,14 @@ Aplicação para **Windows 11** que unifica a gestão completa de playlists do *
 
 ---
 
+## Download (Releases)
+
+Os instaladores Windows 11 (`Setup_YTM_Playlist_Studio.exe` e `Music_Playlist_Studio.exe`) **não fazem parte do código-fonte Git** e estão disponíveis em **[Releases](https://github.com/joselorde/music-playlist-studio/releases)** (com `SHA256SUMS.txt`).
+
+> **Nota sobre Windows SmartScreen / Antivírus:** os executáveis empacotados com PyInstaller não têm certificado digital (*code signing*), pelo que o Windows SmartScreen ou o antivírus podem mostrar um aviso. Confirma o hash em `SHA256SUMS.txt` ou executa a partir do código-fonte.
+
+---
+
 ## Como Executar a Partir do Código-Fonte
 
 ```powershell
@@ -32,14 +40,13 @@ streamlit run app_ytm.py
 
 Ou no Windows, executa `Iniciar_App_YTM.bat` após criar o ambiente virtual `venv`.
 
-Os binários compilados (`Setup_YTM_Playlist_Studio.exe` / `Music_Playlist_Studio.exe`) **não fazem parte do código-fonte Git** e devem ser distribuídos apenas através de *GitHub Releases* (ou compilados localmente com `build_standalone_exe.py`).
-
 ---
 
 ## Privacidade e Segurança
 
 - Todas as sessões, tokens e backups são guardados **apenas localmente** no computador do utilizador (`%LOCALAPPDATA%\YTMPlaylistStudio` em modo `.exe`, ou na raiz em modo script).
 - O `.gitignore` exclui automaticamente `browser.json`, `oauth.json`, `spotify_config.json`, `spotify_token.json`, `spotify_web_session.json`, `.spotify_cache`, backups (`backup_ytm_*`, `backup_spotify_*`) e executáveis `*.exe`.
+- Consulta a [Política de Segurança](SECURITY.md) antes de abrir *Issues*.
 
 ---
 

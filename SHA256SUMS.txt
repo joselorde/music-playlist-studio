@@ -1,0 +1,3 @@
+﻿# Music Playlist Studio v1.0.0 — SHA-256 Checksums
+7c98cfd921479bea40327a227d02376b8a3cb311d4545148111dc2c5a1e8324b  Setup_YTM_Playlist_Studio.exe
+2a7cce779ebba10292fa5184a2a18d2ea60b3ea2bcf741da04211fae9d5ed5f3  Music_Playlist_Studio.exe
